@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    background-color: #e9dde4;
+}
+
+/*sakura petals*/
+.petals {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.petals span {
+    position: absolute;
+    width: 14px;
+    height: 18px;
+    background: #f3b6cc;
+    border-radius: 50% 50% 50% 0;
+    opacity: 0.5;
+    filter: blur(0.4px);
+    transform: rotate(45deg);
+    animation: fall 18s linear infinite;
+    opacity: 0;
+    border: 1px red solid;
+}
+
+
+@keyframes fall {
+    0% {
+        transform: translate(-20px, -10vh) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.5;
+    }
+
+    90% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translate(-10px, 120vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+.petals span:nth-child(1) {
+    left: 5%;
+    animation-duration: 18s;
+    animation-delay: 0s;
+    width: 12px;
+}
+
+.petals span:nth-child(2) {
+    left: 15%;
+    animation-duration: 15s;
+    animation-delay: 4s;
+}
+
+.petals span:nth-child(3) {
+    left: 30%;
+    animation-duration: 20s;
+    animation-delay: 2s;
+    width: 16px;
+}
+
+.petals span:nth-child(4) {
+    left: 45%;
+    animation-duration: 17s;
+    animation-delay: 6s;
+}
+
+.petals span:nth-child(5) {
+    left: 60%;
+    animation-duration: 19s;
+    animation-delay: 3s;
+}
+
+.petals span:nth-child(6) {
+    left: 72%;
+    animation-duration: 16s;
+    animation-delay: 1s;
+    width: 13px;
+}
+
+.petals span:nth-child(7) {
+    left: 85%;
+    animation-duration: 21s;
+    animation-delay: 5s;
+}
+
+.petals span:nth-child(8) {
+    left: 95%;
+    animation-duration: 25s;
+    animation-delay: 7s;
+}
+
+.petals span:nth-child(9) {
+    left: 25%;
+    animation-duration: 23s;
+    animation-delay: 0s;
+    width: 14px;
+}
+
+.petals span:nth-child(10) {
+    left: 53%;
+    animation-duration: 20s;
+    animation-delay: 4s;
+}
